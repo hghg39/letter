@@ -1,31 +1,46 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>For You ❤️</title>
+    <title>For My Favorite Person ❤️</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-<div class="hearts"></div>
+    <!-- Floating Background -->
+    <div class="floating-hearts"></div>
 
-<div class="container">
+    <!-- Landing Page -->
+    <section id="landing">
 
-    <div class="intro" id="intro">
+        <div class="envelope-container">
 
-        <div class="heart">❤</div>
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+                    ❤️
+                </div>
+
+                <div class="envelope-flap"></div>
+
+            </div>
+
+        </div>
 
         <h1>For My Favorite Person</h1>
 
@@ -33,28 +48,46 @@
             I made something for you.
         </p>
 
-        <button id="openBtn">
-            ✉ Open Letter
-        </button>
+        <span class="hint">
+            Click the envelope
+        </span>
 
-    </div>
+    </section>
 
-    <div class="letter hidden" id="letter">
+    <!-- Letter -->
+    <section id="letterPage" class="hidden">
 
         <div class="paper">
 
-            <h2>Hiiiiiiiii ❤️</h2>
+            <div class="paper-top"></div>
 
-            <div id="text"></div>
+            <div class="letter-content">
+
+                <h2>Hiiiiiiiii ❤️</h2>
+
+                <div id="letterText">
+
+                    <!-- JS inserts letter here -->
+
+                </div>
+
+                <div class="signature">
+
+                    <p>With all my love,</p>
+
+                    <h3>Hemanth ❤️</h3>
+
+                </div>
+
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</div>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 
 </html>
+```
